@@ -16,4 +16,9 @@ Configure Open Shortest Path First (OSPF) so routers exchange link-state informa
 ## How to Open
 Download the `.pkt` file and open it in Cisco Packet Tracer to view the topology and device configurations.
 
+## Output
+Topology, device configuration and test results from Cisco Packet Tracer:
+
+![output.png](output.png)
+
 [⬅ Back to main README](../README.md)

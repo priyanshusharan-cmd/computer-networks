@@ -16,4 +16,9 @@ Build topologies with a hub and with a switch, send a simple PDU and compare how
 ## How to Open
 Download the `.pkt` file and open it in Cisco Packet Tracer to view the topology and device configurations.
 
+## Output
+Topology, device configuration and test results from Cisco Packet Tracer:
+
+![output.png](output.png)
+
 [⬅ Back to main README](../README.md)
