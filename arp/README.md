@@ -1,8 +1,19 @@
-# Construct a simple LAN and understand the operation of Address Resolution Protocol (ARP)
+# Address Resolution Protocol (ARP)
 
 **Tool:** Cisco Packet Tracer
+
+## Aim
+Build a simple LAN and watch how ARP maps IP addresses to MAC addresses before packets are sent.
+
+## Concepts Covered
+- ARP request / reply
+- ARP table (`arp -a`)
+- IP to MAC address mapping
 
 ## Files
 - [`arp.pkt`](arp.pkt)
 
-Open the `.pkt` file in Cisco Packet Tracer to view the topology and configuration.
+## How to Open
+Download the `.pkt` file and open it in Cisco Packet Tracer to view the topology and device configurations.
+
+[⬅ Back to main README](../README.md)

@@ -2,6 +2,9 @@
 
 **Language:** Python 3
 
+## Aim
+Detect transmission errors with a 16-bit CRC-CCITT code, using the generator polynomial x¹⁶ + x¹² + x⁵ + 1.
+
 ## Files
 - [`crc.py`](crc.py)
 
@@ -16,3 +19,4 @@ python3 crc.py
 
 ![output-without-errors.png](output-without-errors.png)
 
+[⬅ Back to main README](../README.md)
