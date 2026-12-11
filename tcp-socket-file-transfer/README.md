@@ -14,6 +14,7 @@ python3 tcp-client.py   # terminal 2
 ```
 
 ## Output
+
 ![client-output.png](client-output.png)
 
 ![server-output.png](server-output.png)
