@@ -17,6 +17,10 @@
 
 ---
 
+📄 **[View the complete Lab Record (PDF)](record.pdf)**
+
+---
+
 ## 👨‍🎓 Student & Course Information
 
 <div align="center">
@@ -235,6 +239,7 @@ computer-networks/
 ├── tcp-socket-file-transfer/
 ├── udp-socket-file-transfer/
 ├── crc-ccitt/
+├── record.pdf          → complete lab record
 ├── LICENSE
 └── README.md
 ```
