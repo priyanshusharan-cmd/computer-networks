@@ -69,45 +69,6 @@
 
 ---
 
-## 🔍 Highlights
-
-<table>
-<tr>
-<td width="50%" align="center">
-
-**🗺️ OSPF: topology, config and routing table**
-
-<img src="ospf/output.png" width="100%">
-
-</td>
-<td width="50%" align="center">
-
-**🏷️ VLAN: PCs grouped by VLAN**
-
-<img src="vlan/output.png" width="100%">
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-
-**🔎 ARP: PDU details at PC0**
-
-<img src="arp/output-2.png" width="100%">
-
-</td>
-<td width="50%" align="center">
-
-**🪣 Leaky Bucket: packet flow table**
-
-<img src="leaky-bucket/leaky-bucket-output-1.png" width="100%">
-
-</td>
-</tr>
-</table>
-
----
-
 ## 🧠 How each experiment works
 
 <details>
